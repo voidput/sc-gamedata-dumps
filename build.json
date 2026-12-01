@@ -3,10 +3,9 @@
   "channel": "PTU",
   "patch": "5.0.0",
   "branch": "sc-alpha-5.0.0",
-  "revision": 1,
+  "revision": 2,
   "extractor": {
-    "commit": "8b843442d452f9b75324fb02fde71b5e14598158",
-    "dirty": true
+    "commit": "f8c6a028b4f1dbbccc93e9fcf47c50eb45ad83fe"
   },
   "files": [
     {
