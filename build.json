@@ -1,245 +1,245 @@
 {
-  "build": "4.10.201.48085",
-  "channel": "LIVE",
-  "patch": "4.10.0",
-  "branch": "sc-alpha-4.10.0",
-  "revision": 9,
+  "build": "5.0.203.55743",
+  "channel": "PTU",
+  "patch": "5.0.0",
+  "branch": "sc-alpha-5.0.0",
+  "revision": 3,
   "extractor": {
     "commit": "fdb2ef4fdae61424db206fe58841c5f280594aa0"
   },
   "files": [
     {
       "name": "data/game-ammo.json",
-      "sha256": "37bb0dba19e2cc79be226d18b7f555e80023284bdee11bc0c82bd8a1648135b2",
-      "bytes": 137636,
+      "sha256": "d95833ac09b8ee5731afdd6b293ac5318000b411f1c77a3737e74061fe4aeff5",
+      "bytes": 142605,
       "schema": "game-ammo@1"
     },
     {
       "name": "data/game-armor.json",
-      "sha256": "97ec48222fa8c3a54ef1474f0149bd773b5f2d8032153ac05c7d7242ed4627c9",
-      "bytes": 2115994,
+      "sha256": "c2f66e883bdc7a62bd83433a27b9055d9d0512d9e472ea5c28b7c5ab7fcb4e85",
+      "bytes": 2324583,
       "schema": "game-armor@1"
     },
     {
       "name": "data/game-atmosphere.json",
-      "sha256": "8342153cd84234f78a828c787a521bfbf873595209ce7b9786ba1e0cfd06b695",
-      "bytes": 92331,
+      "sha256": "6c958d25fb0835738a41e336a161ea0ee649631541f3f3d4e64bed3ef4e04e47",
+      "bytes": 95390,
       "schema": "game-atmosphere@1"
     },
     {
       "name": "data/game-attributes.json",
-      "sha256": "ae039beadc392cc4b4bb8b06449dda9d7da9234efcc27bbd221262f91204d188",
-      "bytes": 76700,
+      "sha256": "85a55684c37d472de28210d77efe16a3b34c58eadc0ecd72634e958288b937dd",
+      "bytes": 72133,
       "schema": "game-attributes@1"
     },
     {
       "name": "data/game-blueprints.json",
-      "sha256": "b0a39543e16958fd349b56e748d1d5f588a738489b32ab3239beef4c1f78dad4",
-      "bytes": 3465153,
+      "sha256": "bbdfb9be24bf8c3835218f1944723a0e1ef0183474e1a859f508c51dc9a07e37",
+      "bytes": 3606145,
       "schema": "game-blueprints@1"
     },
     {
       "name": "data/game-bodies.json",
-      "sha256": "f4322cf4b5032f49155bacd4aa2fb07b9928743bac2a249958019c78d2f111e6",
-      "bytes": 43714,
+      "sha256": "212088295ffb8db3d5328943f713b01b5707cdb38ce9ad9d6d48518e648f9690",
+      "bytes": 47843,
       "schema": "game-bodies@1"
     },
     {
       "name": "data/game-cargo.json",
-      "sha256": "34fbc718e43ffb39fce565c43986e42cbeb0fb381553aa699bae037d73e5f23d",
-      "bytes": 52441,
+      "sha256": "2ba7d3356fe53050a831baeb56ae1231f03c4026de9ce636ece4c25609509143",
+      "bytes": 52442,
       "schema": "game-cargo@1"
     },
     {
       "name": "data/game-commodities.json",
-      "sha256": "63a5e128187a04bbb2089dd746e4bbafe27f26637f4cdb14cf288edd343fbbe5",
-      "bytes": 503355,
+      "sha256": "2330ccc96f16816840e4c34a166693bd8b0897a173686006037c1d4746b18f9c",
+      "bytes": 549628,
       "schema": "game-commodities@1"
     },
     {
       "name": "data/game-consumables.json",
-      "sha256": "b88e35d9ff6b3cf1418e2d9259a3726be133008255598f3e00dc25afeb044f71",
-      "bytes": 118105,
+      "sha256": "a7cdc5be15633f73564144f85fc47936b7c0066dcc37670f7e984645a98bb7ea",
+      "bytes": 118104,
       "schema": "game-consumables@1"
     },
     {
       "name": "data/game-containers.json",
-      "sha256": "5639d9588734faa6788d90e47484d745c54901cfba2b3dccffc4d10b5d28fa6e",
-      "bytes": 165712,
+      "sha256": "36ed38ccae48c82f5a5da9faa4c67a15b19e5a8191bf16f3e48623a19dd724fd",
+      "bytes": 165223,
       "schema": "game-containers@1"
     },
     {
       "name": "data/game-contracts.json",
-      "sha256": "240cd3e5540103918f04281f3b58bb3ec62c4fbe95dbdc00387315cd42bd1a57",
-      "bytes": 5553813,
+      "sha256": "b54ff535a157f7305a1192991f8201ad574ae6e46b6546a06514d7f9128afe3d",
+      "bytes": 6252664,
       "schema": "game-contracts@1"
     },
     {
       "name": "data/game-fire.json",
-      "sha256": "d8ee6204cb0fbf247c7134019dc6eebd3f959841633c8d2f022d9aa0f0e71a4b",
-      "bytes": 706822,
+      "sha256": "bdfe454b5717aa99deb76f62def9ed7f2b4b08818d2e2fa621e4b28a110a5a0d",
+      "bytes": 719141,
       "schema": "game-fire@1"
     },
     {
       "name": "data/game-fps-weapons.json",
-      "sha256": "d07602720c6e0866dea720b8fabafbc95bdec7e97fd389966f1c161905721298",
-      "bytes": 113166,
+      "sha256": "77e8b51c26d8e958043f0af05308b6dd5846a38a36002b8bc1ca4c8b2f92618e",
+      "bytes": 115333,
       "schema": "game-fps-weapons@1"
     },
     {
       "name": "data/game-item-obtain.json",
-      "sha256": "e18f3a2b3b6558a228301d5c1f42185cbb038c7dddcf0b4f33d728d4b115147d",
-      "bytes": 2242107,
+      "sha256": "4adbf33e5cf74cca9ebf97c7fc20431f459e17ba62c41d1cf549a5c2dd2daf8b",
+      "bytes": 2755391,
       "schema": "game-item-obtain@1"
     },
     {
       "name": "data/game-item-sources.json",
-      "sha256": "ab5429951e956d36faa4f4574f5ed71b1a96cc05855f823f67470acc93e00913",
-      "bytes": 1544253,
+      "sha256": "ea57a2753de8973d37466dd2551e724cb46c00e5e434efaa86498f885dbd9c27",
+      "bytes": 3038418,
       "schema": "game-item-sources@1"
     },
     {
       "name": "data/game-item-tags.json",
-      "sha256": "17827f7b726e2c10f0b11490c7b3ea5c42e0132915e192e3751cefef30c3bb39",
-      "bytes": 6041190,
+      "sha256": "6d1cadd86b2e1a3e06b76d2547f38d488009f445526f6d84eb9f2c8fee9655ed",
+      "bytes": 6188420,
       "schema": "game-item-tags@1"
     },
     {
       "name": "data/game-keybinds.json",
-      "sha256": "1831b11d73afee253c437bd1bea91cf6454584b576861593e36946269e14ba9e",
-      "bytes": 394136,
+      "sha256": "0cab10f595b1c8dbbdc00a67293741a9c1c32eda9d57b70c5bfa37bc68e4f97d",
+      "bytes": 391101,
       "schema": "game-keybinds@1"
     },
     {
       "name": "data/game-law.json",
-      "sha256": "444ffd3722565a9166c736d5883a3b027a34eaab4eef6c2c25ca3bfda78bd9c7",
-      "bytes": 23934,
+      "sha256": "85cb080c79e9a9a774bd5a5a403f6515b83946513bb0832ebae1977ae9343444",
+      "bytes": 23933,
       "schema": "game-law@1"
     },
     {
       "name": "data/game-loot.json",
-      "sha256": "d11841efd98ee64765e80a253f73ce8d962e3b4b74fbcb4685fb67295ed59290",
-      "bytes": 407577,
+      "sha256": "806753d666aea9f60e97770a89b9a4e5a6609a48be282accf3182d02b9b649f6",
+      "bytes": 404367,
       "schema": "game-loot@1"
     },
     {
       "name": "data/game-manufacturers.json",
-      "sha256": "f2c007d0860acd0118e9dc8e8ed61ccac1ba34e9d602e0a62e40b2b5c95f3f69",
-      "bytes": 32502,
+      "sha256": "179740fd6b110031c7b41b5f64d3af94e2cce98bffbeeb09ea9412c04fe19671",
+      "bytes": 32501,
       "schema": "game-manufacturers@1"
     },
     {
       "name": "data/game-mining-spawns.json",
-      "sha256": "ff55a597a74bfa8146da82b478e53f742afb1c5732aec96a305b582742904544",
-      "bytes": 1039819,
+      "sha256": "b86cfb3451900740e1b46a56941734ccf8709ea0d8f380de47e3f7547639d5e5",
+      "bytes": 1080854,
       "schema": "game-mining-spawns@1"
     },
     {
       "name": "data/game-mining.json",
-      "sha256": "a9d29bc9210cd394ba8bde97281f27192fe7b7360fcce7f8445fbf8ddf5e8689",
-      "bytes": 23847,
+      "sha256": "a757fd491cb931bce2d65c16e62b3d5c8ab11225ecf5f821a4464aa6e3370acd",
+      "bytes": 23846,
       "schema": "game-mining@1"
     },
     {
       "name": "data/game-missions.json",
-      "sha256": "5a0db9b00a64180e197077c9906b6c09847c6bae8560a3acef0ae45ab83fe454",
-      "bytes": 2043667,
+      "sha256": "2024cf06ee1ef737311460618e916f240ad5275e9ce2bf5f2a5876ae703fbc77",
+      "bytes": 2043834,
       "schema": "game-missions@1"
     },
     {
       "name": "data/game-npc-loadouts.json",
-      "sha256": "160cbd11b8771df7af26fd312bd149016b6cfd66d3c674df3f91f5bf37e39063",
-      "bytes": 2673263,
+      "sha256": "6d9c84b50b1cf406d449a211559daed6063bf30a050cc07ed73529670cd63c7e",
+      "bytes": 3399996,
       "schema": "game-npc-loadouts@1"
     },
     {
       "name": "data/game-ordnance.json",
-      "sha256": "11ede514e6938ae451691103ac0135ae221fb7efcc9aa526d151a621403881ef",
-      "bytes": 634574,
+      "sha256": "f07b43375db297da658a712b44aad224d37160131568d6462d3a5f46c40b56b1",
+      "bytes": 637935,
       "schema": "game-ordnance@1"
     },
     {
       "name": "data/game-paints.json",
-      "sha256": "100e9365748bb4b5925eac5bcb2d068564b688003d6202de2192fc3b867629d1",
-      "bytes": 1997824,
+      "sha256": "28726cdec185c183c39a7294f375a3b31191e4df91806c4480be1d9ced63814c",
+      "bytes": 2005860,
       "schema": "game-paints@1"
     },
     {
       "name": "data/game-quantum.json",
-      "sha256": "4567858e32d308ea21e85656c27aa692613fca0472357a55b8894046866d8760",
-      "bytes": 838,
+      "sha256": "f93e4834eb0d89b26ae5c35e02a692be3070227144acae3e59fdfb1bb8db3420",
+      "bytes": 837,
       "schema": "game-quantum@1"
     },
     {
       "name": "data/game-refining.json",
-      "sha256": "8f43157ef155346d5b85bb940486a99e50a33c8a90c6ed173ec3cb8e01ad8292",
-      "bytes": 13838,
+      "sha256": "d5acae3152facb8c9026706b342e21b90c2666994e1e39d329fedf9c37411f86",
+      "bytes": 13837,
       "schema": "game-refining@1"
     },
     {
       "name": "data/game-reputation.json",
-      "sha256": "dc4072d927f56283a496e97e34cc4d5c9024aa50d68bee5040d21f2f2ee8c0ba",
-      "bytes": 196552,
+      "sha256": "a6193ca7758ead95ce144a88b55a8f5b2c972ff8913ac510a0e245b2c6534f0f",
+      "bytes": 196977,
       "schema": "game-reputation@1"
     },
     {
       "name": "data/game-salvage.json",
-      "sha256": "04ef3ac1dcf806d2fdd837de155aa5514fb8f9306f99311f5dca521b0ec9acf2",
-      "bytes": 2121,
+      "sha256": "13963dc8fe5a49238fd6fd0d4ec969985235c9a4d02ce445d59c1c9d82f86d6f",
+      "bytes": 2122,
       "schema": "game-salvage@1"
     },
     {
       "name": "data/game-search-index.json",
-      "sha256": "db6b587d6fab7071e678c02d0e9e9dbe965dbd05e423ec29790264caf8163346",
-      "bytes": 1422469,
+      "sha256": "8f17bddd75272bfdb08c33d2ca6e114c0778cebc3e8e46c2f67d3ba6519fe809",
+      "bytes": 1486010,
       "schema": "game-search-index@1"
     },
     {
       "name": "data/game-ship-components.json",
-      "sha256": "6c4ae0fba0c548301a8e8e66012880673f00ea206b2973f3802bf64c59309179",
-      "bytes": 4412182,
+      "sha256": "725b802ba4197b3bb6555200da14a15fb41be5e157033e9f5baa68357c62a0af",
+      "bytes": 4433611,
       "schema": "game-ship-components@1"
     },
     {
       "name": "data/game-ships.json",
-      "sha256": "5951be8d6711534e562751ac28aaba0a3a42b1bbc3c713bf97b94de6bdcea1a2",
-      "bytes": 10512169,
+      "sha256": "9ae6fa405f38a03e8e223df2632284277ad0d5983004e83e282c5740f28bd901",
+      "bytes": 10606182,
       "schema": "game-ships@1"
     },
     {
       "name": "data/game-shops.json",
-      "sha256": "2980f40ed1206b69610abf1d6fd19a37ff5c5a5b8b9728306b141163f326ce5d",
-      "bytes": 3974,
+      "sha256": "17dbbed42ad7026c61f90737f30f26a423ef7429cd68beca70167566ed214f58",
+      "bytes": 3973,
       "schema": "game-shops@1"
     },
     {
       "name": "data/game-starmap.json",
-      "sha256": "525c5e8e44b8db4e14e810d55d40bb5916eebccab6854c853906a6c53026102f",
-      "bytes": 1160902,
+      "sha256": "3c35aae4f355a19be688cf1802630ff732c3608b2a29a19b4c3ffa7462f878e7",
+      "bytes": 1174613,
       "schema": "game-starmap@1"
     },
     {
       "name": "data/game-strings-english.json",
-      "sha256": "e5a79cc360d1aa182c35d5e8f5428459eca36fc4cf476d0d342c46148e5f6089",
-      "bytes": 851569,
+      "sha256": "dbf5ab65b1491b9b8a86d05e4a778005b6fc4703d728a4e98a27e41c563a0ad9",
+      "bytes": 898998,
       "schema": "game-strings-english@1"
     },
     {
       "name": "data/game-tag-index.json",
-      "sha256": "b29893e4c099f3ab44c66f7f2d08ab0a958558d1724cfb8ef0af414756efa91d",
-      "bytes": 1052502,
+      "sha256": "317180c15d994dbde880841bc8d3804ee838ccbef6478c78a179ba5df11f4452",
+      "bytes": 1033249,
       "schema": "game-tag-index@1"
     },
     {
       "name": "data/game-weapons.json",
-      "sha256": "39db25d95d6185e14ef45b06242ec9cd554870714fad16381755001e0fd3df73",
-      "bytes": 1131305,
+      "sha256": "6e225ac2447547d8c6f253357ce8e36e164806a839519a14aef12f4dce24136f",
+      "bytes": 1164309,
       "schema": "game-weapons@1"
     },
     {
       "name": "data/game-wikelo-trades.json",
-      "sha256": "e7f51985c79f261ac37ef7e857f3aa7e1992e7450e8fb99190d94ad8bf43ccb4",
-      "bytes": 92613,
+      "sha256": "e5a9f4cf2a4706dac5be749f6dff40d6ae76b7e0149e4365862d202dbf79a82f",
+      "bytes": 97527,
       "schema": "game-wikelo-trades@1"
     }
   ]
